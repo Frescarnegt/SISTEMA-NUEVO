@@ -1,0 +1,5 @@
+<!-- Name Field -->
+<div class="form-group col-sm-4 py-2">
+    {!! Form::label('name', 'Name:') !!}
+    {!! Form::text('name', null, ['x-model' => 'form.name', 'class' => 'form-control', 'required', 'maxlength' => 45, 'maxlength' => 45]) !!}
+</div>

@@ -1,0 +1,298 @@
+<?php
+
+namespace Database\Seeders;
+
+use Illuminate\Database\Seeder;
+
+class ProductoProduccionesTableSeeder extends Seeder
+{
+
+    /**
+     * Auto generated seed file
+     *
+     * @return void
+     */
+    public function run()
+    {
+        
+
+        \DB::table('producto_producciones')->delete();
+        
+        \DB::table('producto_producciones')->insert(array (
+            0 => 
+            array (
+                'id' => 1,
+                'producto_id' => 4,
+                'sede_id' => 1,
+                'codigo_barra' => '004020125000110080',
+                'plu' => '004',
+                'fecha' => '020125',
+                'secuencial' => '0001',
+                'peso' => '1008',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:36:20',
+                'updated_at' => '2025-01-07 03:36:20',
+                'deleted_at' => NULL,
+            ),
+            1 => 
+            array (
+                'id' => 2,
+                'producto_id' => 9,
+                'sede_id' => 1,
+                'codigo_barra' => '009020125000110760',
+                'plu' => '009',
+                'fecha' => '020125',
+                'secuencial' => '0001',
+                'peso' => '1076',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:37:54',
+                'updated_at' => '2025-01-07 03:37:54',
+                'deleted_at' => NULL,
+            ),
+            2 => 
+            array (
+                'id' => 3,
+                'producto_id' => 4,
+                'sede_id' => 1,
+                'codigo_barra' => '004060125000412830',
+                'plu' => '004',
+                'fecha' => '060125',
+                'secuencial' => '0004',
+                'peso' => '1283',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:38:11',
+                'updated_at' => '2025-01-07 03:38:11',
+                'deleted_at' => NULL,
+            ),
+            3 => 
+            array (
+                'id' => 4,
+                'producto_id' => 16,
+                'sede_id' => 1,
+                'codigo_barra' => '016020125000111380',
+                'plu' => '016',
+                'fecha' => '020125',
+                'secuencial' => '0001',
+                'peso' => '1138',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:38:36',
+                'updated_at' => '2025-01-07 03:38:36',
+                'deleted_at' => NULL,
+            ),
+            4 => 
+            array (
+                'id' => 5,
+                'producto_id' => 29,
+                'sede_id' => 1,
+                'codigo_barra' => '029020125000111070',
+                'plu' => '029',
+                'fecha' => '020125',
+                'secuencial' => '0001',
+                'peso' => '1107',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:39:18',
+                'updated_at' => '2025-01-07 03:39:18',
+                'deleted_at' => NULL,
+            ),
+            5 => 
+            array (
+                'id' => 6,
+                'producto_id' => 26,
+                'sede_id' => 1,
+                'codigo_barra' => '026020125000110050',
+                'plu' => '026',
+                'fecha' => '020125',
+                'secuencial' => '0001',
+                'peso' => '1005',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:39:33',
+                'updated_at' => '2025-01-07 03:39:33',
+                'deleted_at' => NULL,
+            ),
+            6 => 
+            array (
+                'id' => 7,
+                'producto_id' => 4,
+                'sede_id' => 1,
+                'codigo_barra' => '004020125000210140',
+                'plu' => '004',
+                'fecha' => '020125',
+                'secuencial' => '0002',
+                'peso' => '1014',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:39:57',
+                'updated_at' => '2025-01-07 03:39:57',
+                'deleted_at' => NULL,
+            ),
+            7 => 
+            array (
+                'id' => 8,
+                'producto_id' => 9,
+                'sede_id' => 1,
+                'codigo_barra' => '009020125000210210',
+                'plu' => '009',
+                'fecha' => '020125',
+                'secuencial' => '0002',
+                'peso' => '1021',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:40:08',
+                'updated_at' => '2025-01-07 03:40:08',
+                'deleted_at' => NULL,
+            ),
+            8 => 
+            array (
+                'id' => 9,
+                'producto_id' => 16,
+                'sede_id' => 1,
+                'codigo_barra' => '016020125000210270',
+                'plu' => '016',
+                'fecha' => '020125',
+                'secuencial' => '0002',
+                'peso' => '1027',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:40:27',
+                'updated_at' => '2025-01-07 03:40:27',
+                'deleted_at' => NULL,
+            ),
+            9 => 
+            array (
+                'id' => 10,
+                'producto_id' => 26,
+                'sede_id' => 1,
+                'codigo_barra' => '026020125000210270',
+                'plu' => '026',
+                'fecha' => '020125',
+                'secuencial' => '0002',
+                'peso' => '1027',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:40:50',
+                'updated_at' => '2025-01-07 03:40:50',
+                'deleted_at' => NULL,
+            ),
+            10 => 
+            array (
+                'id' => 11,
+                'producto_id' => 32,
+                'sede_id' => 1,
+                'codigo_barra' => '032020125000210000',
+                'plu' => '032',
+                'fecha' => '020125',
+                'secuencial' => '0002',
+                'peso' => '1000',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:41:02',
+                'updated_at' => '2025-01-07 03:41:02',
+                'deleted_at' => NULL,
+            ),
+            11 => 
+            array (
+                'id' => 12,
+                'producto_id' => 29,
+                'sede_id' => 1,
+                'codigo_barra' => '029020125000210100',
+                'plu' => '029',
+                'fecha' => '020125',
+                'secuencial' => '0002',
+                'peso' => '1010',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:41:17',
+                'updated_at' => '2025-01-07 03:41:17',
+                'deleted_at' => NULL,
+            ),
+            12 => 
+            array (
+                'id' => 13,
+                'producto_id' => 35,
+                'sede_id' => 1,
+                'codigo_barra' => '035020125000210000',
+                'plu' => '035',
+                'fecha' => '020125',
+                'secuencial' => '0002',
+                'peso' => '1000',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:41:38',
+                'updated_at' => '2025-01-07 09:34:14',
+                'deleted_at' => NULL,
+            ),
+            13 => 
+            array (
+                'id' => 14,
+                'producto_id' => 35,
+                'sede_id' => 1,
+                'codigo_barra' => '035020125000410300',
+                'plu' => '035',
+                'fecha' => '020125',
+                'secuencial' => '0004',
+                'peso' => '1030',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:41:47',
+                'updated_at' => '2025-01-07 09:34:05',
+                'deleted_at' => NULL,
+            ),
+            14 => 
+            array (
+                'id' => 15,
+                'producto_id' => 35,
+                'sede_id' => 1,
+                'codigo_barra' => '035020125000310260',
+                'plu' => '035',
+                'fecha' => '020125',
+                'secuencial' => '0003',
+                'peso' => '1026',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 03:41:59',
+                'updated_at' => '2025-01-07 08:38:15',
+                'deleted_at' => '2025-01-07 08:38:15',
+            ),
+            15 => 
+            array (
+                'id' => 16,
+                'producto_id' => 35,
+                'sede_id' => 1,
+                'codigo_barra' => '035020125000310260',
+                'plu' => '035',
+                'fecha' => '020125',
+                'secuencial' => '0003',
+                'peso' => '1026',
+                'usuario_empacador' => '0',
+                'vendido' => NULL,
+                'reservado' => NULL,
+                'created_at' => '2025-01-07 08:48:28',
+                'updated_at' => '2025-01-07 09:33:57',
+                'deleted_at' => NULL,
+            ),
+        ));
+        
+        
+    }
+}
